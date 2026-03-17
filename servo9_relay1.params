@@ -1,0 +1,9 @@
+# based on hvdef.dat for StellarH7V2:
+# GPIO(58) ~ S5
+
+SERVO9_FUNCTION: 0 ->- 1
+
+RELAY1_FUNCTIOM: 0 -> 1
+RELAY1_PIN: 0 -> 58 # S5
+
+RC12_OPTION: 0 -> 28
